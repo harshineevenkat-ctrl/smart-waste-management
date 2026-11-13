@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --background: #F7FAF7;
+  --foreground: #1C2B22;
+
+  /* Climate-Tech & Environmental Design Tokens */
+  --color-forest: #173D2B;
+  --color-forest-dark: #102C20;
+  --color-primary: #2F6B4F;
+  --color-primary-hover: #24543E;
+  --color-sage: #8FC49A;
+  --color-mint: #E5F1E7;
+  --color-app-bg: #F7FAF7;
+  --color-surface: #FFFFFF;
+  --color-surface-hover: #F0F5F1;
+  --color-sidebar: #F4F8F5;
+
+  --color-text-main: #1C2B22;
+  --color-text-sub: #68766D;
+  --color-text-muted: #8F9E94;
+  --color-border: #DCE7DE;
+  --color-border-subtle: #E8F0EA;
+
+  /* Functional Telemetry Badges */
+  --color-normal: #2F6B4F;
+  --color-normal-soft: #E5F1E7;
+  --color-warning: #C28424;
+  --color-warning-soft: #FEF6E9;
+  --color-full: #C34A4A;
+  --color-full-soft: #FDEEEE;
+  --color-offline: #6F7D75;
+  --color-offline-soft: #EFF3F0;
+  --color-info: #3C6E82;
+  --color-info-soft: #E8F2F6;
+}
+
+@theme {
+  --color-forest: #173D2B;
+  --color-forest-dark: #102C20;
+  --color-primary: #2F6B4F;
+  --color-primary-hover: #24543E;
+  --color-sage: #8FC49A;
+  --color-mint: #E5F1E7;
+  --color-app-bg: #F7FAF7;
+  --color-surface: #FFFFFF;
+  --color-surface-hover: #F0F5F1;
+  --color-sidebar: #F4F8F5;
+
+  --color-text-main: #1C2B22;
+  --color-text-sub: #68766D;
+  --color-text-muted: #8F9E94;
+  --color-border: #DCE7DE;
+  --color-border-subtle: #E8F0EA;
+
+  --color-normal: #2F6B4F;
+  --color-normal-soft: #E5F1E7;
+  --color-warning: #C28424;
+  --color-warning-soft: #FEF6E9;
+  --color-full: #C34A4A;
+  --color-full-soft: #FDEEEE;
+  --color-offline: #6F7D75;
+  --color-offline-soft: #EFF3F0;
+  --color-info: #3C6E82;
+  --color-info-soft: #E8F2F6;
+
+  --font-serif: "Instrument Serif", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: var(--font-geist-sans), "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+body {
+  background-color: var(--color-app-bg);
+  color: var(--color-text-main);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Serif font utility for hero headlines */
+.font-serif-heading {
+  font-family: var(--font-serif);
+  letter-spacing: -0.015em;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #C8D8CB;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A3BCA7;
+}
+
+/* Organic Mesh Gradients */
+.mesh-gradient-hero {
+  background: radial-gradient(circle at 15% 20%, rgba(229, 241, 231, 0.85) 0%, transparent 45%),
+              radial-gradient(circle at 85% 30%, rgba(143, 196, 154, 0.25) 0%, transparent 50%),
+              radial-gradient(circle at 50% 85%, rgba(47, 107, 79, 0.12) 0%, transparent 55%),
+              #F7FAF7;
+}
+
+.mesh-gradient-dark {
+  background: radial-gradient(circle at 20% 30%, rgba(47, 107, 79, 0.5) 0%, transparent 60%),
+              radial-gradient(circle at 80% 70%, rgba(143, 196, 154, 0.25) 0%, transparent 50%),
+              #102C20;
+}
+
+/* Glassmorphic Panels */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(220, 231, 222, 0.85);
+}
+
+.glass-panel-dark {
+  background: rgba(23, 61, 43, 0.7);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(143, 196, 154, 0.2);
+}
+
+/* Premium Card Hover Lift */
+.card-premium {
+  background: #FFFFFF;
+  border: 1px solid #DCE7DE;
+  border-radius: 1rem;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.35s ease;
+}
+
+.card-premium:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px -8px rgba(23, 61, 43, 0.08), 0 4px 12px -4px rgba(23, 61, 43, 0.03);
+  border-color: #8FC49A;
+}
+
+/* Interactive Cursor-Glare Card */
+.card-glare {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.3s ease;
+}
+
+.card-glare::after {
+  content: "";
+  position: absolute;
+  inset: -100%;
+  background: radial-gradient(circle at 50% 50%, rgba(143, 196, 154, 0.12), transparent 60%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+}
+
+.card-glare:hover::after {
+  opacity: 1;
+}
+
+/* Scroll Entrance Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Scanning Beam Animation */
+@keyframes scanBeam {
+  0% {
+    top: 0%;
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    top: 100%;
+    opacity: 0;
+  }
+}
+
+.animate-scan-beam {
+  animation: scanBeam 2.5s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(1deg);
+  }
+}
+
+.animate-float-gentle {
+  animation: floatGentle 6s ease-in-out infinite;
+}
+
+/* Respect user reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

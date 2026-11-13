@@ -1,0 +1,15 @@
+{
+  "name": "smart-waste-hardware-bridge",
+  "version": "1.0.0",
+  "description": "Secure Local USB Serial Bridge Service for Arduino Uno Hardware",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js --mock"
+  },
+  "dependencies": {
+    "@serialport/parser-readline": "^13.0.0",
+    "serialport": "^12.0.0"
+  }
+}

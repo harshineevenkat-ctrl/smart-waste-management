@@ -1,0 +1,10 @@
+{
+  "name": "waste-classification-model-service",
+  "version": "1.0.0",
+  "description": "Local HTTP Waste Classification Model Service (Mock Server & ML Contract Implementation)",
+  "main": "server.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}

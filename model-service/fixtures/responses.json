@@ -1,0 +1,43 @@
+{
+  "high_confidence_organic": {
+    "predicted_class": "ORGANIC",
+    "confidence": 0.96,
+    "model_version": "mobilenet_v2_waste_v1.0",
+    "processing_time_ms": 115
+  },
+  "high_confidence_recyclable": {
+    "predicted_class": "RECYCLABLE",
+    "confidence": 0.94,
+    "model_version": "mobilenet_v2_waste_v1.0",
+    "processing_time_ms": 128
+  },
+  "low_confidence": {
+    "predicted_class": "ORGANIC",
+    "confidence": 0.52,
+    "model_version": "mobilenet_v2_waste_v1.0",
+    "processing_time_ms": 140
+  },
+  "unknown_object": {
+    "predicted_class": "UNKNOWN",
+    "confidence": 0.35,
+    "model_version": "mobilenet_v2_waste_v1.0",
+    "processing_time_ms": 132
+  },
+  "malformed_missing_confidence": {
+    "predicted_class": "ORGANIC",
+    "model_version": "mobilenet_v2_waste_v1.0",
+    "processing_time_ms": 100
+  },
+  "malformed_out_of_bounds_confidence": {
+    "predicted_class": "ORGANIC",
+    "confidence": 1.5,
+    "model_version": "mobilenet_v2_waste_v1.0",
+    "processing_time_ms": 100
+  },
+  "malformed_unexpected_class": {
+    "predicted_class": "HAZARDOUS_NUCLEAR",
+    "confidence": 0.99,
+    "model_version": "mobilenet_v2_waste_v1.0",
+    "processing_time_ms": 100
+  }
+}
