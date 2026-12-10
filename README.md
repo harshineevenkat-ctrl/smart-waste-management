@@ -2,6 +2,17 @@
 
 An IoT-enabled full-stack web application designed for intelligent waste segregation, real-time ultrasonic fill-level monitoring, municipal fleet collection management, camera-based waste classification, and Arduino Uno actuator integration.
 
+## Project Demo
+
+### Hardware Prototype
+![Arduino, ESP32-CAM, ultrasonic sensors and servo wiring](docs/hardware.jpg)
+
+### Dashboard (from an earlier run)
+![Dashboard showing a plastic bottle classified as recyclable](docs/dashboard.png)
+
+### System Flow
+![Sequence diagram from photo capture to bin opening](docs/sequence.png)
+
 ## Highlights
 
 - **Waste classifier:** MobileNetV2 transfer learning, 7 classes
