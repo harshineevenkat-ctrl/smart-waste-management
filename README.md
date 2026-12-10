@@ -1,4 +1,4 @@
-# Smart Waste Management System
+#AI-Based Agentic Smart Waste Management System
 
 An IoT-enabled full-stack web application designed for intelligent waste segregation, real-time ultrasonic fill-level monitoring, municipal fleet collection management, camera-based waste classification, and Arduino Uno actuator integration.
 
