@@ -27,7 +27,35 @@ An IoT-enabled full-stack web application designed for intelligent waste segrega
 > Real serial mode activates physical USB serial communication to the Arduino Uno, real SG90 servo motor lids, HC-SR04 ultrasonic rangefinding, and local CNN vision inference.
 
 ---
+## Technology Stack
 
+### Frontend
+- Next.js
+- TypeScript
+- React
+
+### AI / Machine Learning
+- Python
+- TensorFlow / Keras
+- MobileNetV2
+- NumPy
+- Pillow (PIL)
+- FastAPI
+- Pydantic
+- Requests
+
+### IoT & Hardware
+- Arduino Uno
+- ESP32-CAM
+- SG90 Servo Motors
+- HC-SR04 Ultrasonic Sensors
+- C++ (Arduino Firmware)
+
+### Backend & Database
+- Node.js
+- Supabase
+- PostgreSQL
+- Gemini API (Agentic AI)
 ## 1. System Architecture
 
 ```mermaid
