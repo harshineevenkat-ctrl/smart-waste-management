@@ -1,6 +1,14 @@
-# Smart Waste Management System (Phase 3 Integration)
+# Smart Waste Management System
 
 An IoT-enabled full-stack web application designed for intelligent waste segregation, real-time ultrasonic fill-level monitoring, municipal fleet collection management, camera-based waste classification, and Arduino Uno actuator integration.
+
+## Highlights
+
+- **Waste classifier:** MobileNetV2 transfer learning, 7 classes
+- **Test results:** 95.75% accuracy and 0.96 macro F1 on 1,507 test images
+- **Gemini LLM agent:** captures and classifies, adjusts the camera, reads bin levels, opens bins or asks a human
+- **Safety first:** safety rules stay in code, with a rule-based fallback if there is no API key
+- **Agent setup:** set the `GEMINI_API_KEY` environment variable before starting the model service
 
 > **OPERATING MODE NOTICE**:  
 > The system supports both **Simulated / Mock Mode** and **Real Hardware / Serial Mode**.  
